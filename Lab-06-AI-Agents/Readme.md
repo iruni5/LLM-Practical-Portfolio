@@ -6,13 +6,13 @@ This laboratory explores the development of an Intelligent University Assistant 
 
 ## Implementation Methods
 
-### Method 01 – Python-Based Implementation
+### Python-Based Implementation
 
 This approach focuses on building an AI assistant programmatically using Python, integrating tools, memory, university-related data and other functionalities.
 
 Implementation details, source code, notebooks and evidence are maintained in the `Method_01_Python` directory.
 
-### Method 02 – Visual Workflow-Based Implementation Using n8n
+### Visual Workflow-Based Implementation Using n8n
 
 This approach explores the development of an Intelligent University Assistant using n8n, Ollama, conversational memory and external integrations.
 
@@ -24,8 +24,8 @@ Implementation details, workflow exports, documentation and evidence are maintai
 
 | Directory | Description |
 |---|---|
-| `Method_01_Python` | Python-based implementation |
-| `Method_02_n8n` | n8n-based implementation |
+| `Python` | Python-based implementation |
+| `n8n` | n8n-based implementation |
 | `comparison` | Comparison of the two approaches |
 
 ## Objectives
