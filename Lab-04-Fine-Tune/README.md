@@ -34,6 +34,11 @@ Fine-tune a small instruction-tuned causal language model (`Qwen/Qwen2.5-0.5B-In
   Side-by-side comparison table contrasting base model hallucinations/refusals against accurate  ByteForge domain responses, achieving a BLEU score jump from 3.44 to 100.00.
   * ![Comparison Table and BLEU Score](screenshots/04_comparison_and_bleu.png)
 
+ - **Training Summary:** Completed fine-tuning with `SFTTrainer` (final training loss: `0.059`).
+- **Evaluation & BLEU Scores:**
+  - Original Model BLEU Score: `3.44`
+  - Fine-Tuned Model BLEU Score: `100.00`
+
 ## Observations
 
 * GPUs accelerate fine-tuning significantly over CPUs by parallelizing dense matrix multiplications during forward/backward passes and supporting `FP16` / quantized tensor operations within VRAM limits.
